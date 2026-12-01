@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SportMach - Inicio y Muro Social</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+</head>
+<body class="bg-[#0f1713] text-white font-['Lexend',sans-serif] min-h-screen flex flex-col">
+  <div id="sportmach-navbar"></div>
+  <main class="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+      <aside class="lg:col-span-3 space-y-6">
+        <div class="rounded-2xl bg-[#18261f] border border-[#283930] p-5 text-center">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80" alt="Carlos" class="size-20 rounded-full mx-auto object-cover border-2 border-[#00e677]" />
+          <h2 class="mt-3 text-lg font-bold">Carlos Mendoza</h2>
+          <p class="text-xs text-[#00e677]">@cmendoza • Nivel Pro</p>
+          <div class="mt-4 pt-4 border-t border-[#283930] grid grid-cols-3 gap-2">
+            <div><p class="font-bold">48</p><p class="text-[11px] text-gray-400">Partidos</p></div>
+            <div><p class="font-bold text-[#00e677]">1,420</p><p class="text-[11px] text-gray-400">Puntos</p></div>
+            <div><p class="font-bold">#12</p><p class="text-[11px] text-gray-400">Ranking</p></div>
+          </div>
+          <a href="perfil.html" class="mt-4 block w-full py-2 rounded-xl bg-[#22342b] hover:bg-[#00e677] hover:text-[#0f1713] text-xs font-bold transition-colors">Ver Mi Perfil</a>
+        </div>
+        <div class="rounded-2xl bg-[#18261f] border border-[#283930] p-5 space-y-2">
+          <h3 class="text-sm font-bold mb-2">Accesos Directos</h3>
+          <a href="canchas-reserva.html" class="block px-3 py-2 rounded-lg bg-[#0f1713] hover:text-[#00e677] text-xs">🏟️ Reservar Cancha Hoy</a>
+          <a href="torneos-detalle.html" class="block px-3 py-2 rounded-lg bg-[#0f1713] hover:text-[#00e677] text-xs">🏆 Copa Nocturna Bogotá</a>
+          <a href="mi-historial.html" class="block px-3 py-2 rounded-lg bg-[#0f1713] hover:text-[#00e677] text-xs">📋 Mis Reservas Activas</a>
+        </div>
+      </aside>
+      <section class="lg:col-span-6 space-y-5">
+        <div class="rounded-2xl bg-[#18261f] border border-[#283930] p-4">
+          <textarea id="post-text" rows="2" placeholder="¿Buscas jugadores o quieres compartir un resultado?" class="w-full rounded-xl bg-[#0f1713] border-[#283930] text-sm text-white p-3"></textarea>
+          <div class="mt-3 flex justify-between items-center">
+            <a href="publicar-ideas.html" class="text-xs text-gray-400 hover:text-[#00e677]">+ Convocatoria detallada</a>
+            <button onclick="addPost()" class="bg-[#00e677] text-[#0f1713] font-bold text-xs px-4 py-2 rounded-lg">Publicar</button>
+          </div>
+        </div>
+        <div id="feed-list" class="space-y-4">
+          <article class="rounded-2xl bg-[#18261f] border border-[#283930] p-5">
+            <div class="flex justify-between items-center">
+              <div><h4 class="font-bold text-sm">Andrés Silva</h4><p class="text-xs text-gray-400">Hace 20 min • Bogotá</p></div>
+              <span class="text-xs px-2.5 py-1 rounded-full bg-[#00e677]/15 text-[#00e677] font-bold">Fútbol 7</span>
+            </div>
+            <p class="mt-3 text-sm text-gray-300">Faltan 2 jugadores para completar equipo hoy a las 8:00 PM en Complejo El Campín. Cuota $18.000 COP.</p>
+            <div class="mt-4 pt-3 border-t border-[#283930] flex justify-between text-xs">
+              <button onclick="this.classList.toggle('text-[#00e677]')" class="text-gray-400 hover:text-[#00e677]">♥ 14 Me gusta</button>
+              <a href="mensajes.html" class="text-[#00e677] font-bold hover:underline">Escribir al chat →</a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <aside class="lg:col-span-3 space-y-6">
+        <div class="rounded-2xl bg-[#18261f] border border-[#283930] p-5">
+          <h3 class="text-sm font-bold mb-3">Comunidades Activas</h3>
+          <a href="grupos-detalle.html" class="block p-3 rounded-xl bg-[#0f1713] border border-[#283930] hover:border-[#00e677] text-xs">
+            <p class="font-bold text-white">Fútbol 7 Nocturno Bogotá</p>
+            <p class="text-gray-400 mt-1">342 miembros • Partido hoy</p>
+          </a>
+        </div>
+      </aside>
+    </div>
+    
+  </main>
+  <footer class="border-t border-[#283930] bg-[#18261f]/40 py-6 mt-12 text-center text-xs text-gray-400">
+    SportMach © 2026 • Red Deportiva Integral • <a href="soporte.html" class="text-[#00e677] hover:underline">Soporte y Ayuda</a>
+  </footer>
+  <script>function addPost(){const t=document.getElementById('post-text');if(!t.value.trim())return;document.getElementById('feed-list').insertAdjacentHTML('afterbegin',`<article class='rounded-2xl bg-[#18261f] border border-[#00e677]/40 p-5'><h4 class='font-bold text-sm'>Carlos Mendoza • Ahora</h4><p class='mt-2 text-sm text-gray-300'>${t.value}</p></article>`);t.value='';}</script>
+  <script src="navbar.js"></script>
+</body>
+</html>

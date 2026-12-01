@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SportMach - Mi Perfil Deportivo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+</head>
+<body class="bg-[#0f1713] text-white font-['Lexend',sans-serif] min-h-screen flex flex-col">
+  <div id="sportmach-navbar"></div>
+  <main class="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    
+    <div class="max-w-4xl mx-auto rounded-2xl bg-[#18261f] border border-[#283930] p-8">
+      <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+        <div class="flex items-center gap-4">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80" alt="Carlos" class="size-20 rounded-2xl object-cover border-2 border-[#00e677]" />
+          <div><h1 class="text-2xl font-black">Carlos Mendoza</h1><p class="text-xs text-gray-400">@cmendoza • Bogotá, Colombia</p></div>
+        </div>
+        <div class="flex gap-2">
+          <a href="mi-historial.html" class="px-4 py-2 rounded-xl bg-[#22342b] text-xs font-bold">Mi Historial</a>
+          <a href="perfil-editar.html" class="px-4 py-2 rounded-xl bg-[#00e677] text-[#0f1713] text-xs font-bold">Editar Perfil</a>
+        </div>
+      </div>
+      <div class="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
+        <div class="p-4 rounded-xl bg-[#0f1713]"><p class="text-xs text-gray-400">Partidos</p><p class="text-xl font-black mt-1">48</p></div>
+        <div class="p-4 rounded-xl bg-[#0f1713]"><p class="text-xs text-gray-400">Victorias</p><p class="text-xl font-black text-[#00e677] mt-1">31</p></div>
+        <div class="p-4 rounded-xl bg-[#0f1713]"><p class="text-xs text-gray-400">Ranking</p><p class="text-xl font-black mt-1">#12</p></div>
+        <div class="p-4 rounded-xl bg-[#0f1713]"><p class="text-xs text-gray-400">Fair Play</p><p class="text-xl font-black mt-1">4.9/5</p></div>
+      </div>
+    </div>
+    
+  </main>
+  <footer class="border-t border-[#283930] bg-[#18261f]/40 py-6 mt-12 text-center text-xs text-gray-400">
+    SportMach © 2026 • Red Deportiva Integral • <a href="soporte.html" class="text-[#00e677] hover:underline">Soporte y Ayuda</a>
+  </footer>
+  
+  <script src="navbar.js"></script>
+</body>
+</html>

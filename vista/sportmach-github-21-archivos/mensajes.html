@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SportMach - Mensajes y Chat</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+</head>
+<body class="bg-[#0f1713] text-white font-['Lexend',sans-serif] min-h-screen flex flex-col">
+  <div id="sportmach-navbar"></div>
+  <main class="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    
+    <div class="rounded-2xl bg-[#18261f] border border-[#283930] p-6 max-w-4xl mx-auto">
+      <h1 class="text-xl font-black border-b border-[#283930] pb-4">Chat: Capitanes Fútbol 7</h1>
+      <div id="chat-box" class="py-6 space-y-3 min-h-[240px]">
+        <div class="bg-[#0f1713] p-3 rounded-xl max-w-md text-sm"><strong>Andrés:</strong> ¡Confirmada la cancha de las 8 PM en El Campín!</div>
+      </div>
+      <form onsubmit="event.preventDefault();const i=document.getElementById('msg-in');if(i.value){document.getElementById('chat-box').innerHTML+=`<div class='bg-[#00e677] text-[#0f1713] font-medium p-3 rounded-xl max-w-md ml-auto text-sm'>${i.value}</div>`;i.value='';}" class="flex gap-2">
+        <input id="msg-in" type="text" placeholder="Escribe un mensaje..." class="flex-1 rounded-xl bg-[#0f1713] border-[#283930] text-sm text-white px-4 py-2" />
+        <button type="submit" class="px-5 py-2 rounded-xl bg-[#00e677] text-[#0f1713] font-bold text-sm">Enviar</button>
+      </form>
+    </div>
+    
+  </main>
+  <footer class="border-t border-[#283930] bg-[#18261f]/40 py-6 mt-12 text-center text-xs text-gray-400">
+    SportMach © 2026 • Red Deportiva Integral • <a href="soporte.html" class="text-[#00e677] hover:underline">Soporte y Ayuda</a>
+  </footer>
+  
+  <script src="navbar.js"></script>
+</body>
+</html>

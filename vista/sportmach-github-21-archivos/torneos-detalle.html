@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SportMach - Detalle de Torneo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+</head>
+<body class="bg-[#0f1713] text-white font-['Lexend',sans-serif] min-h-screen flex flex-col">
+  <div id="sportmach-navbar"></div>
+  <main class="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    
+    <a href="torneos.html" class="text-xs text-[#00e677] hover:underline">← Volver a Torneos</a>
+    <div class="mt-4 rounded-2xl bg-[#18261f] border border-[#283930] p-8">
+      <h1 class="text-3xl font-black">Copa Nocturna Bogotá - Fútbol 7</h1>
+      <p class="text-sm text-gray-300 mt-2">Fase de grupos y eliminación directa. Incluye arbitraje profesional e hidratación.</p>
+      <form action="mi-historial.html" class="mt-6 space-y-4 max-w-lg">
+        <input type="text" required placeholder="Nombre de tu equipo" class="w-full rounded-xl bg-[#0f1713] border-[#283930] text-sm text-white px-4 py-2.5" />
+        <button type="submit" class="px-6 py-3 rounded-xl bg-[#00e677] text-[#0f1713] font-bold text-sm">Inscribir Equipo ($350.000 COP)</button>
+      </form>
+    </div>
+    
+  </main>
+  <footer class="border-t border-[#283930] bg-[#18261f]/40 py-6 mt-12 text-center text-xs text-gray-400">
+    SportMach © 2026 • Red Deportiva Integral • <a href="soporte.html" class="text-[#00e677] hover:underline">Soporte y Ayuda</a>
+  </footer>
+  
+  <script src="navbar.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html class="dark" lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SportMach - Reservar Cancha</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+</head>
+<body class="bg-[#0f1713] text-white font-['Lexend',sans-serif] min-h-screen flex flex-col">
+  <div id="sportmach-navbar"></div>
+  <main class="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+    
+    <a href="canchas.html" class="text-xs text-[#00e677] hover:underline">← Volver a Canchas</a>
+    <div class="mt-4 max-w-2xl rounded-2xl bg-[#18261f] border border-[#283930] p-8">
+      <h1 class="text-2xl font-black">Reservar: Complejo Sintético El Campín</h1>
+      <p class="text-xs text-gray-400 mt-1">Cancha Sintética #2 • Bogotá</p>
+      <form action="mi-historial.html" class="mt-6 space-y-4">
+        <div><label class="block text-xs font-bold mb-1">Fecha</label><input type="date" required value="2026-12-05" class="w-full rounded-xl bg-[#0f1713] border-[#283930] text-sm text-white px-4 py-2.5" /></div>
+        <div><label class="block text-xs font-bold mb-1">Horario disponible</label><select class="w-full rounded-xl bg-[#0f1713] border-[#283930] text-sm text-white px-4 py-2.5"><option>6:00 PM - 7:00 PM ($110.000)</option><option>8:00 PM - 9:00 PM ($120.000)</option></select></div>
+        <button type="submit" class="w-full py-3 rounded-xl bg-[#00e677] text-[#0f1713] font-bold text-sm">Confirmar Reserva</button>
+      </form>
+    </div>
+    
+  </main>
+  <footer class="border-t border-[#283930] bg-[#18261f]/40 py-6 mt-12 text-center text-xs text-gray-400">
+    SportMach © 2026 • Red Deportiva Integral • <a href="soporte.html" class="text-[#00e677] hover:underline">Soporte y Ayuda</a>
+  </footer>
+  
+  <script src="navbar.js"></script>
+</body>
+</html>
